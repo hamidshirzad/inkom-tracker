@@ -1,0 +1,7 @@
+{
+  "name": "FinTrack",
+  "description": "A smart application to manage your income, expenses, and get a quick tax estimation, powered by Gemini for intelligent expense categorization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
